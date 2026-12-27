@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "id": "streamgive",
+  "id": "givez",
   "version": "1.0.0",
-  "name": "Stream Giveaway",
+  "name": "Giveaway Zone",
   "environment": "client",
   "entrypoints": {
-    "client": ["sk.streamgive.StreamGiveMod"]
+    "client": ["sk.givez.ZoneMod"]
   },
   "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
 }
